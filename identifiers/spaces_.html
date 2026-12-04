@@ -23,9 +23,10 @@ None
 
 <pre class = "code">
 ; Simple autocorrect example that uses hash tables. This preserves spaces.
+; Type: "   monday     monday        monday"
 on *:input:*:{
-  var -n %temp $parms
-  var -n %temp = $regsubex(%temp,/((?&lt;=^| )\w+)/g,$iif($hget(autocorrect,\1) != $null,$v1,\1))
+  if (!$hget(autocorrect)) { hadd -m autocorrect monday Monday }
+  var -n %temp = $regsubex($parms,/((?&lt;=^| )\w+)/g,$iif($hget(autocorrect,\1) != $null,$v1,\1))
   if ($left($1,1) != /) && (!$ctrlenter) {
     $spaces(send, PRIVMSG $target : $+ %temp)
     $spaces(echo, -aitc own $+(&lt;,$me,&gt;) %temp)
@@ -38,7 +39,14 @@ on *:input:*:{
 Added: mIRC v7.86 (29 Oct 2026)
 
 <H4>Notes</H4>
-None
+The 'input' parameter from spaces.dll was deprecated in v7.52. If your spaces.dll script uses the 'input' parameter, it needs to be replaced with '$parms'.
+<pre class = "code">
+  ; This line will not work.
+  var %input = $dll(spaces.dll, input, )
+
+  ; This line will work.
+  var %input = $parms
+</pre>
 
 <H4>See also</H4>
 
