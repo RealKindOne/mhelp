@@ -974,6 +974,10 @@
 		<param name="Local" value="identifiers\isdde.html">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="$isdevice()">
+		<param name="Local" value="identifiers\isdevice_.html">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="$isdir">
 		<param name="Local" value="identifiers\isdir.html">
 		</OBJECT>

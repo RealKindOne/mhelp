@@ -555,6 +555,7 @@
       - [$isalias](identifiers/isalias.md)
       - [$isbit](identifiers/isbit.md)
       - [$isdde](identifiers/isdde.md)
+      - [$isdevice()](identifiers/isdevice_.md)
       - [$isdir](identifiers/isdir.md)
       - [$isfile](identifiers/isfile.md)
       - [$isid](identifiers/isid.md)
