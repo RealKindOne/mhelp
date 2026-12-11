@@ -2046,10 +2046,6 @@
 		<param name="Local" value="identifiers\var.html">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
-		<param name="Name" value="$vc">
-		<param name="Local" value="identifiers\vc.html">
-		</OBJECT>
-	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="$vcmd">
 		<param name="Local" value="identifiers\vcmd.html">
 		</OBJECT>

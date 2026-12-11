@@ -836,7 +836,6 @@
       - [$v1](identifiers/v1.md)
       - [$v2](identifiers/v2.md)
       - [$var](identifiers/var.md)
-      - [$vc](identifiers/vc.md)
       - [$vcmd](identifiers/vcmd.md)
       - [$vcmdstat](identifiers/vcmdstat.md)
       - [$vcmdver](identifiers/vcmdver.md)
